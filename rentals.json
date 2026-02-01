@@ -1,0 +1,23 @@
+[
+    {
+        "brand": "Toyota yaris",
+        "rate": 24.0,
+        "license": "123456789num",
+        "customer": "Thando Ncube",
+        "type": "Car"
+    },
+    {
+        "brand": "Volvo m3",
+        "rate": 45.0,
+        "license": "123456789mun",
+        "customer": "thando andile",
+        "type": "Van"
+    },
+    {
+        "brand": "\\Toyota Yaris",
+        "rate": 15.0,
+        "license": "12345qwerty",
+        "customer": "thando ncube",
+        "type": "Car"
+    }
+]
