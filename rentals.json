@@ -19,5 +19,61 @@
         "license": "12345qwerty",
         "customer": "thando ncube",
         "type": "Car"
+    },
+    {
+        "brand": "python3 -u \"/Users/Thando/Desktop/mani code /final assignment code mani/tempCodeRunnerFile.py\"",
+        "rate": 25.0,
+        "license": "123456789a",
+        "customer": "Thando Ncube",
+        "type": "Car"
+    },
+    {
+        "brand": "Nissan d4",
+        "rate": 56.0,
+        "license": "123456789b",
+        "customer": "Jesse Visser",
+        "type": "Car"
+    },
+    {
+        "brand": "Land Cruiser x4",
+        "rate": 67.0,
+        "license": "123456789c",
+        "customer": "Tamutsa Katso",
+        "type": "Car"
+    },
+    {
+        "brand": "Toyota Hilux",
+        "rate": 45.0,
+        "license": "123456789d",
+        "customer": "Praultah Kapora",
+        "type": "Car"
+    },
+    {
+        "brand": "Suzuki v6q11",
+        "rate": 30.0,
+        "license": "123456789m",
+        "customer": "Joshua Matselele",
+        "type": "Motorcycle"
+    },
+    {
+        "brand": "Volvo compressor",
+        "rate": 250.0,
+        "license": "123456789t",
+        "customer": "Zibusiso Sibanda",
+        "type": "Truck"
+    },
+    {
+        "brand": "Scania rs11",
+        "rate": 85.0,
+        "license": "123456789v",
+        "customer": "Mthokozisi Moyo",
+        "type": "Van"
+    },
+    {
+        "brand": "Tesla Model X",
+        "rate": 95.0,
+        "license": "123456789L",
+        "customer": "Elon Musk",
+        "type": "ElectricCar"
     }
 ]
